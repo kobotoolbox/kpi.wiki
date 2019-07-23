@@ -1,0 +1,35 @@
+_Note: we assume you used [kobo-install](https://github.com/kobotoolbox/kobo-install) to setup your development environment._
+
+## Things to do when things don't work
+
+If your http://kf.kobo.local/ is broken, try these things:
+
+1. Check out `python run.py --logs` output.
+2. Check http://kf.kobo.local/service_health/ status.
+3. You should be on `kobo-install` on `master` on latest commit -- see if you're not behind.
+4. Restart `npm run watch`, as sometimes hot reloading chokes on itself.
+5. Restart `kobo-install` instance: `python run.py --stop && python run.py`.
+6. When there are `kpi` Backend changes on your branch, you may need to rebuild it: `python run.py --rebuild-kpi`.
+7. If you're on `kpi`'s non-`master` branch, try switching to `master` and see if problem still occurs.
+
+Hardcore options:
+
+1. Wipe out database by removing `kobo-docker/.vols` directory.
+2. Stop all docker containers `docker stop $(docker ps -aq)`.
+3. Remove all stopped docker containers and unused data: `docker system prune`.
+4. Remove `kobo-docker` and `kobo-deployments` directories, and hard restart `kobo-install`: `python run.py --stop && python run.py --setup`.
+
+## Nginx bind issue
+
+This error:
+
+```
+nginx_1 | nginx: [emerg] bind() to 0.0.0.0:80 failed (98: Address already in use)
+nginx_1 | nginx: [emerg] bind() to [::]:80 failed (98: Address already in use)
+…
+nginx_1 | nginx: [emerg] still could not bind()
+```
+
+1. Enter nginx container: `docker exec -it kobo-docker_nginx_1 bash` (your container name may be a bit different).
+2. Run `sv stop nginx`.
+
