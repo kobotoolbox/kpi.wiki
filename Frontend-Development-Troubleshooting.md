@@ -14,10 +14,11 @@ If your http://kf.kobo.local/ is broken, try these things:
 
 Hardcore options:
 
-1. Wipe out database by removing `kobo-docker/.vols` directory.
-2. Stop all docker containers `docker stop $(docker ps -aq)`.
-3. Remove all stopped docker containers and unused data: `docker system prune`.
-4. Remove `kobo-docker` and `kobo-deployments` directories, and hard restart `kobo-install`: `python run.py --stop && python run.py --setup`.
+1. Restart Docker.
+2. Wipe out database by removing `kobo-docker/.vols` directory.
+3. Stop all docker containers `docker stop $(docker ps -aq)`.
+4. Remove all stopped docker containers and unused data: `docker system prune`.
+5. Remove `kobo-docker` and `kobo-deployments` directories, and hard restart `kobo-install`: `python run.py --stop && python run.py --setup`.
 
 ## Nginx bind issue
 
