@@ -9,7 +9,7 @@ If your http://kf.kobo.local/ is broken, try these things:
 3. You should be on `kobo-install` on `master` on latest commit -- see if you're not behind.
 4. Restart `npm run watch`, as sometimes hot reloading chokes on itself.
 5. Restart `kobo-install` instance: `python run.py --stop && python run.py`.
-6. When there are `kpi` Backend changes on your branch, you may need to rebuild it: `python run.py --rebuild-kpi`.
+6. When there are `kpi` Backend changes on your branch, you may need to rebuild it: `python run.py --build-kpi`.
 7. If you're on `kpi`'s non-`master` branch, try switching to `master` and see if problem still occurs.
 
 Hardcore options:
