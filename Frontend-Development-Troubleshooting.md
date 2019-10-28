@@ -35,3 +35,10 @@ nginx_1 | nginx: [emerg] still could not bind()
 1. Enter nginx container: `docker exec -it kobo-docker_nginx_1 bash` (your container name may be a bit different).
 2. Run `sv stop nginx`.
 
+## Developing on production build
+
+1. Enter your KPI container: `docker exec -it kpi_1 bash`
+2. Build: `npm run build`
+3. Gather new static files: `python manage.py collectstatic`
+4. Exit container
+5. Restart KPI: `./run.py -cf restart kpi`
