@@ -12,16 +12,8 @@ If your http://kf.kobo.local/ is broken, try these things:
 6. Restart `kobo-install` instance: `python run.py --stop && python run.py`.
 7. When there are `kpi` Backend changes on your branch, you may need to rebuild it: `python run.py --build-kpi`.
 8. If you're on `kpi`'s non-`master` branch, try switching to `master` and see if problem still occurs.
-9. Rerun migrations:
-   ```
-   ./run.py -cf exec kpi bash
-   ./manage.py migrate
-   ```
-10. If you get this error for Docker on MacOS, try restarting docker:
-   ```
-   ERROR: An HTTP request took too long to complete. 
-   Retry with --verbose to obtain debug information.
-   ```
+9. Rerun migrations: `./run.py -cf exec kpi bash` and `./manage.py migrate`
+10. If you get this error for Docker on MacOS, try restarting docker: `ERROR: An HTTP request took too long to complete. Retry with --verbose to obtain debug information.`
 
 Hardcore options:
 
