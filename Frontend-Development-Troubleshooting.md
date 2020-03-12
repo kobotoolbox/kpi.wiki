@@ -19,8 +19,8 @@ If your http://kf.kobo.local/ is broken, try these things:
    ```
 10. If you get this error for Docker on MacOS, try restarting docker:
    ```
-   ERROR: An HTTP request took too long to complete. Retry with --verbose to obtain debug information.
-   If you encounter this issue regularly because of slow network conditions, consider setting COMPOSE_HTTP_TIMEOUT to a higher value (current value: 60).
+   ERROR: An HTTP request took too long to complete. 
+   Retry with --verbose to obtain debug information.
    ```
 
 Hardcore options:
