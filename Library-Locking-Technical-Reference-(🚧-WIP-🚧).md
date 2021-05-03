@@ -196,8 +196,8 @@ And finally in `content.survey`, each question that has been assigned a locking 
 Of the four asset types (`asset`, `template`, question` and `block`), only `template`s and `survey`s handle library locking features and the locks are enforced _only_ on surveys. Practically, this means the following:
 
 Assume an XLSForm containing valid locking features is imported:
-- If imported as a `block` (imported through the Library section), then all traces of locking are excluded and/or stripped from the asset. This results in a `block` asset that will be equivalent to a form uploaded without any locking features included
-- If imported as a `survey` (imported through the Projects section) or `template` (not yet supported) then all locks are intact.
+- If imported as a `block` (imported through the Library section), then all traces of locking are excluded and/or stripped from the asset. This results in a `block` asset that will be equivalent to a form uploaded without any locking features;
+- If imported as a `survey` (imported through the Projects section) or `template` (not yet supported) then all locks are intact:
   - If, from within the form-builder: 
     - a question is added to the library, then all locks are stripped from the new `question` asset
     - a group of questions is added to the library as a `block` (not yet support), then all locks are stripped
