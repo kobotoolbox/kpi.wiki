@@ -201,7 +201,7 @@ And finally in `content.survey`, each question that has been assigned a locking 
 
 ## Locking Profiles and Asset Types
 
-Of the four asset types (`asset`, `template`, question` and `block`), only `template`s and `survey`s handle library locking features and the locks are enforced _only_ on surveys. Practically, this means the following:
+Of the four asset types (`asset`, `template`, `question` and `block`), only `template`s and `survey`s handle library locking features and the locks are enforced _only_ on surveys. Practically, this means the following:
 
 Assume an XLSForm containing valid locking features is imported:
 - If imported as a `block` (imported through the Library section), then all traces of locking are excluded and/or stripped from the asset. This results in a `block` asset that will be equivalent to a form uploaded without any locking features;
