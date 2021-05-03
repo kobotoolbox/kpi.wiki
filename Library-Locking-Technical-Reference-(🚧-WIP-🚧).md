@@ -223,7 +223,7 @@ Assume an XLSForm containing valid locking features is imported:
 | `question`          | import to `template`    | not locked               |
 | `question`          | `question` to `block`   | not locked               |
 
-### Uploading Locked XLSForms
+### Importing Locked XLSForms
 
 Until uploading of XLSForms directly to `template`s [is implemented](https://chat.kobotoolbox.org/#narrow/stream/7-UX.2FUI/topic/Template.20handling.20%28for.20Library.20Locking%29/near/24726), there are three main ways of obtaining a locked template:
 - Import a locked XLSForm as a `survey` and clone to a `template`
@@ -232,3 +232,7 @@ Until uploading of XLSForms directly to `template`s [is implemented](https://cha
 - Manually `PATCH` an "unlocked" template
 
 ## UI/UX Behaviour With Locking
+
+### Fully locked form
+
+
