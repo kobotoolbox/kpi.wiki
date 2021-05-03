@@ -6,10 +6,10 @@ Currently, only locking set within the XLSForm itself is supported, but will be 
 
 - Staging server: http://kf.unicef.kbtdev.org/
 - Backend:
-  - kobotoolbox/kpi#3082
-  - kobotoolbox/formpack#238
+  - [kobotoolbox/kpi#3082](https://github.com/kobotoolbox/kpi/pull/3082)
+  - [kobotoolbox/formpack#238](https://github.com/kobotoolbox/formpack/pull/238)
 - Frontend:
-  - kobotoolbox/kpi#3127
+  - [kobotoolbox/kpi#3127](https://github.com/kobotoolbox/kpi/pull/3127)
 
 ## Restrictions
 
