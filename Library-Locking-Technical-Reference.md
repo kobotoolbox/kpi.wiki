@@ -16,12 +16,13 @@
 - [Locking Profiles and Asset Types](#locking-profiles-and-asset-types)
   - [Importing Locked XLSForms](#importing-locked-xlsforms)
 - [Useful Links](#useful-links)
+- [Terminology](#terminology)
 
 ## Overview
 
 > Currently, only locking set within the XLSForm itself is supported, but will be incorporated into the form-builder at some point in the future.
 
-"Library locking" refers to the feature enabling various aspects of a survey to be "locked" when created from a template containing locking attributes. All aspects of a forms editing are available to be locked through the assigning of "locking profiles" to the form, question or group level. These locking profiles can be allocated granular "restrictions" that group together locking functionality or the form can be fully locked down, preventing editing of any aspect.
+"Library locking" refers to the feature enabling various aspects of a survey to be "locked"[^1] when created from a template containing locking attributes. All aspects of a forms editing are available to be locked through the assigning of "locking profiles" to the form, question or group level. These locking profiles can be allocated granular "restrictions" that group together locking functionalities, or the form can be fully locked down, preventing editing of all aspects.
 
 ## Restrictions
 
@@ -249,3 +250,7 @@ Until uploading of XLSForms directly to `template`s [is implemented](https://cha
   - [kobotoolbox/kpi#3127](https://github.com/kobotoolbox/kpi/pull/3127)
 - [Project board](https://github.com/kobotoolbox/kpi/projects/4)
 - [Internal discussion](https://chat.kobotoolbox.org/#narrow/stream/4-KoBo-Dev/topic/Library.20locking)
+
+## Terminology
+
+[^1]: Keyword used to assign a restriction to a profile in the `kobo--locking-profiles` sheet
