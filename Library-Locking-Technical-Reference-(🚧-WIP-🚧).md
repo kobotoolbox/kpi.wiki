@@ -134,7 +134,7 @@ The [logic](https://github.com/kobotoolbox/kpi/pull/3082/files#diff-527a6215d93d
 - `lock_any` is set to `True` if any of the following cases are true:
   - `lock_all` is `True`,
   - A `kobo--locking-profile` is set in the `settings` sheet, or
-  - A `kobo--locking-profile` is set in the `survey` sheet
+  - _At least one_ `kobo--locking-profile` is set in the `survey` sheet
 
 In the example above, the following will be present in the `asset.summary`:
 ```
