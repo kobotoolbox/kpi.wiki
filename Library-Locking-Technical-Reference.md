@@ -103,7 +103,7 @@ From within the `kobo--locking-profiles` sheet, all the locking profiles are def
 
 ### `settings`
 
-> Set form-level restrictions and `[kobo--lock_all](#kobo--lock_all)` Boolean
+> Set form-level restrictions and [`kobo--lock_all`](#kobo--lock_all) Boolean
 
 | kobo--locking-profile | kobo--lock_all |
 |-----------------------|----------------|
