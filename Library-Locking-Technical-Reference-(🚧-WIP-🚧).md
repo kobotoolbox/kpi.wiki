@@ -62,11 +62,13 @@ The accepted strings for the value of `kobo--lock_all` are the same as in the `s
 
 ## XLSForm
 
-There are three sheets where locking profiles are defined and set: `survey`, `settings` and `kobo--locking-profiles`. The sheet of `kobo--locking-profiles` is not officially supported by pyxform and is KoBoToolbox-specific.
+There are three sheets where locking profiles are defined and set: `survey`, `settings` and `kobo--locking-profiles`. The sheet of `kobo--locking-profiles` is not officially supported by [pyxform](https://github.com/XLSForm/pyxform) and is KoBoToolbox-specific.
 
 From within the `kobo--locking-profiles` sheet, all the "locking profiles" are defined in matrix structure, using the keyword "locked" to set a specific locking "restriction" to locked for a specific "profile". For example:
 
 ### `kobo--locking-profiles`
+
+> Define the profiles and assign them restrictions
 
 | restriction       | profile_1 | profile_2 | profile_3 |
 |-------------------|-----------|-----------|-----------|
@@ -78,11 +80,15 @@ From within the `kobo--locking-profiles` sheet, all the "locking profiles" are d
 
 ### `settings`
 
+> Set form-level restrictions and `kobo--lock_all` Boolean
+
 | kobo--locking-profile | kobo--lock_all |
 |-----------------------|----------------|
 | profile_3             | false          |
 
 ### `survey`
+
+> Set question and group-level restrictions
 
 | type       | name    | kobo--locking-profile |
 |------------|---------|-----------------------|
