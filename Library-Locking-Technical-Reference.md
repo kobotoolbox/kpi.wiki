@@ -22,7 +22,7 @@
 
 > Currently, only locking set within the XLSForm itself is supported, but will be incorporated into the form-builder at some point in the future.
 
-"Library locking" refers to the feature enabling various aspects of a survey to be "locked"[^1] when created from a template containing locking attributes. All aspects of a forms editing are available to be locked through the assigning of "locking profiles" to the form, question or group level. These locking profiles can be allocated granular "restrictions" that group together locking functionalities, or the form can be fully locked down, preventing editing of all aspects.
+"Library locking" refers to the feature enabling various aspects of a survey to be "[^locked](test footnote)" when created from a template containing locking attributes. All aspects of a forms editing are available to be locked through the assigning of "locking profiles" to the form, question or group level. These locking profiles can be allocated granular "restrictions" that group together locking functionalities, or the form can be fully locked down, preventing editing of all aspects.
 
 ## Restrictions
 
