@@ -161,7 +161,7 @@ In the example above, the following will be present in the `asset.summary`:
     ...,
     "kobo--locking-profile"
   ],
-  "lock_all": false,
+  "lock_all": true,
   "lock_any": true,
   ...
 }
@@ -184,7 +184,7 @@ In `content.settings`, the following will be present in a JSON object:
 ```json
 {
   "kobo--locking-profile": "profile_3",
-  "kobo--lock_all": false
+  "kobo--lock_all": true
 }
 ```
 And finally in `content.survey`, each question that has been assigned a locking profile will have a `kobo--locking-profile` attribute as follows:
