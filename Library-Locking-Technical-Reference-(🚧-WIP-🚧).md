@@ -2,6 +2,8 @@
 
 Currently, only locking set within the XLSForm itself is supported, but will be incorporated into the form-builder at some point in the future.
 
+Staging server: http://kf.unicef.kbtdev.org/
+
 ## Restrictions
 
 There are three levels of restrictions that can be set:
@@ -13,42 +15,43 @@ There are three levels of restrictions that can be set:
 
 ### Question-level Restrictions
 
-Name | Description
---- | ---
-choice_add | Add choice to question
-choice_delete | Remove choice from question
-choice_edit | Edit choice labels
-choice_order_edit | Change choice order
-question_delete | Delete question
-question_label_edit | Edit question labels
-question_settings_edit | Edit question settings
-question_skip_logic_edit | Edit skip logic
-question_validation_edit | Edit validation
+| Name                     | Description                                                      |
+|--------------------------|------------------------------------------------------------------|
+| choice_add               | Add new choices to a select_* question                           |
+| choice_delete            | Remove an existing choice from a select_* question               |
+| choice_value_edit        | Edit a choice value (name)                                       |
+| choice_label_edit        | Edit a choice label                                              |
+| choice_order_edit        | Reorder the choices of a select_* question                       |
+| question_delete          | Delete a given question                                          |
+| question_label_edit      | Edit an existing label or hint                                   |
+| question_settings_edit   | Edit a question's settings (other than constraints or relevants) |
+| question_skip_logic_edit | Edit a question's skip logic settings                            |
+| question_validation_edit | Edit a question's validation criteria settings                   |
 
 ### Group-level Restrictions
 
-Name | Description
---- | ---
-group_delete | Delete entire group
-group_split | Split group
-group_label_edit | Edit group labels
-group_question_add | Add question to group
-group_question_delete | Remove question from group
-group_question_order_edit | Change question order within group
-group_settings_edit | Edit group settings
-group_skip_logic_edit | Edit skip logic
+| Name                      | Description                                                                                          |
+|---------------------------|------------------------------------------------------------------------------------------------------|
+| group_delete              | Delete group modal "Delete everything" button (or delete group button if paired with "group_split")  |
+| group_split               | Delete group modal "Ungroup questions" button (or delete group button if paired with "group_delete") |
+| group_label_edit          | Edit a group label                                                                                   |
+| group_question_add        | Adding or cloning questions inside given group (children groups included)                            |
+| group_question_delete     | Delete any question from given group (children groups questions included)                            |
+| group_question_order_edit | Changing order of questions inside given group (children groups included)                            |
+| group_settings_edit       | Changing "All group settings" from given group "Settings"                                            |
+| group_skip_logic_edit     | Changing "Skip Logic" from given group "Settings"                                                    |
 
 ### Form-level Restrictions
 
-Name | Description
---- | ---
-form_replace | Replace whole form
-group_add | Add group
-question_add | Add question
-question_order_edit | Change question order
-translations_add | Manage translations
-form_appearance | Form appearance
-form_meta_edit | Edit form meta questions
+| Name                | Description                                                                            |
+|---------------------|----------------------------------------------------------------------------------------|
+| form_appearance     | Changing form appearance from "Layout & Settings"                                      |
+| form_replace        | Replacing form using Replace Form modal                                                |
+| group_add           | Button for grouping questions                                                          |
+| question_add        | Using "Insert cascading select" option and each Add Question and Clone Question button |
+| question_order_edit | Changing any questions order                                                           |
+| translations_add    | Add new language in Translations Modal                                                 |
+| form_meta_edit      | Edit meta questions from "Layout & Settings"                                           |
 
 Additionally, there is a Boolean that can set in the `settings` sheet that will render the survey completely locked: 
 
@@ -210,5 +213,11 @@ Assume an XLSForm containing valid locking features is imported:
 
 
 ### Uploading Locked XLSForms
+
+Until uploading of XLSForms directly to `template`s [is handled](https://chat.kobotoolbox.org/#narrow/stream/7-UX.2FUI/topic/Template.20handling.20%28for.20Library.20Locking%29/near/24726), there are three main ways of obtaining a locked template:
+- Import a locked XLSForm as a `survey` and clone to a `template`
+- Import directly to a template with [temporary hack](https://github.com/kobotoolbox/kpi/commit/6634a308e31ef4d8619823ee1d2d7d39e71f67a3):
+  - Include a `calculate` question named `kobo--template-test` in the `survey` sheet
+- Manually `PATCH` an "unlocked" template
 
 ## UI/UX Behaviour With Locking
