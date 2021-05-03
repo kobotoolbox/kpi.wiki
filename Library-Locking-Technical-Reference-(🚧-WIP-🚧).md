@@ -185,11 +185,11 @@ Assume an XLSForm containing valid locking features is imported:
 |---------------------|-------------------------|--------------------------|
 | `survey`            | -                       | locked                   |
 | `survey`            | `survey` to `template`  | locked                   |
-| `survey`            | `survey` to `question   | not locked               |
+| `survey`            | `survey` to `question`  | not locked               |
 | `survey`            | `survey` to `block`     | not locked               |
 | `template`          | -                       | locked                   |
 | `template`          | `template` to `survey`  | locked                   |
-| `template`          | `template` to `question | not locked               |
+| `template`          | `template` to `question`| not locked               |
 | `template`          | `template` to `block`   | not locked               |
 | `block`             | -                       | not locked               |
 | `block`             | import to `survey`      | not locked               |
