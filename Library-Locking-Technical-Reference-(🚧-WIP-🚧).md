@@ -118,6 +118,20 @@ The [logic](https://github.com/kobotoolbox/kpi/pull/3082/files#diff-527a6215d93d
   - A `kobo--locking-profile` is set in the `settings` sheet, or
   - A `kobo--locking-profile` is set in the `survey` sheet
 
+In the example above, the following will be present in the `asset.summary`:
+```
+{
+  ...,
+  "columns": [
+    ...,
+    "kobo--locking-profile"
+  ],
+  "lock_all": false,
+  "lock_any": true,
+  ...
+}
+```
+
 In the content, an attribute of `content.restrictions` exists as an array of JSON objects with the following structure:
 ```json
 [
