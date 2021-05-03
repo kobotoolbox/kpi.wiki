@@ -2,9 +2,13 @@
 
 - [Overview](#overview)
 - [Restrictions](#restrictions)
+  - [Question](#question-level-restrictions)
+  - [Group](#group-level-restrictions)
+  - [Form](#form-level-restrictions)
 - [XLSForm Configuration](#xlsform-configuration)
 - [JSON Representation](#json-representation)
 - [Locking Profiles and Asset Types](#locking-profiles-and-asset-types)
+  - [Importing Locked XLSForms](#importing-locked-xlsforms)
 - [Useful Links](#useful-links)
 
 ## Overview
