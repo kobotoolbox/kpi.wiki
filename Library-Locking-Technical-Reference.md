@@ -22,7 +22,7 @@
 
 > Currently, only locking set within the XLSForm itself is supported, but will be incorporated into the form-builder at some point in the future.
 
-"Library locking" refers to the feature enabling various aspects of a survey to be "locked" when created from a template containing locking attributes. All aspects of a forms editing are available to be locked through the assigning of "locking profiles" to the form, question or group level. These locking profiles can be allocated granular "restrictions" that group together locking functionalities, or the form can be fully locked down, preventing editing of all aspects.
+"Library locking" refers to the feature enabling various aspects of a survey to be "[locked](#locked)" when created from a template containing locking attributes. All aspects of a form's editing are available to be locked through the assigning of "locking [profile](#profile)s" at the form, question or group level. These locking profiles can be assigned granular "[restriction](#restriction)s" that group together locking functionalities, or the form can be fully locked down, preventing editing of all aspects.
 
 ## Restrictions
 
@@ -81,13 +81,13 @@ Additionally, there is a Boolean that can set in the `settings` sheet that will 
 |----------------|
 | true           |
 
-The accepted strings for the value of `kobo--lock_all` are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). No error will be thrown if an invalid string is used, only the form will not function as intended from the user's perspective.
+The accepted strings for the value of `[kobo--lock_all](#kobo--lock_all)` are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). No error will be thrown if an invalid string is used, only the form will not function as intended from the user's perspective.
 
 ## XLSForm Configuration
 
-There are three sheets where locking profiles are defined and set: `survey`, `settings` and `kobo--locking-profiles`. The sheet of `kobo--locking-profiles` is not officially supported by [pyxform](https://github.com/XLSForm/pyxform) and is KoBoToolbox-specific, handled in [FormPack](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R18-R79).
+There are three sheets where locking profiles are defined and set: `survey`, `settings` and `[kobo--locking-profiles](#kobo--locking-profiles)`. The sheet of `kobo--locking-profiles` is not officially supported by [pyxform](https://github.com/XLSForm/pyxform) and is KoBoToolbox-specific, handled in [FormPack](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R18-R79).
 
-From within the `kobo--locking-profiles` sheet, all the "locking profiles" are defined in matrix structure, using the keyword "locked" to set a specific locking "restriction" to locked for a specific "profile". For example:
+From within the `kobo--locking-profiles` sheet, all the locking profiles are defined in matrix structure, using the keyword "[locked](#locked)" to set a specific locking "[restriction](#restriction)" to locked for a specific "[profile](#profile)". For example:
 
 ### `kobo--locking-profiles`
 
@@ -103,7 +103,7 @@ From within the `kobo--locking-profiles` sheet, all the "locking profiles" are d
 
 ### `settings`
 
-> Set form-level restrictions and `kobo--lock_all` Boolean
+> Set form-level restrictions and `[kobo--lock_all](#kobo--lock_all)` Boolean
 
 | kobo--locking-profile | kobo--lock_all |
 |-----------------------|----------------|
@@ -140,7 +140,7 @@ In the summary, the following two Boolean attributes describe an overview of the
 - `lock_all`, and
 - `lock_any`
 
-If `kobo--locking-profile` is a column name in the `survey` sheet, it will also be listed in the `asset.summary.columns` array.
+If `[kobo--locking-profile](#kobo--locking-profile)` is a column name in the `survey` sheet, it will also be listed in the `asset.summary.columns` array.
 
 The [logic](https://github.com/kobotoolbox/kpi/pull/3082/files#diff-527a6215d93dbd35938e13897c85c1f17cd50c19f3d9379925551de4671da71bR61-R76) by which each of those Booleans are set is as follows:
 - `lock_all` is `True` _only_ if `kobo--lock_all` is set to `True` in the `settings` sheet, otherwise it is `False`
@@ -237,7 +237,7 @@ Until uploading of XLSForms directly to `template`s [is implemented](https://cha
 - Import a locked XLSForm as a `survey` and clone to a `template`
 - Import directly to a template with [temporary hack](https://github.com/kobotoolbox/kpi/commit/6634a308e31ef4d8619823ee1d2d7d39e71f67a3):
   - Include a `calculate` question named `kobo--template-test` in the `survey` sheet
-- Manually `PATCH` an "unlocked" template
+- Manually `PATCH` an "[unlocked](#unlocked)" `template`
 
 ## Useful Links
 
@@ -253,5 +253,17 @@ Until uploading of XLSForms directly to `template`s [is implemented](https://cha
 
 ## Terminology
 
-#### locked
-Keyword used to assign a restriction to a profile in the `kobo--locking-profiles` sheet
+#### Restriction
+A granular locking attribute that can be assigned to a profile and control the locking behaviour at the question, group or form level.
+#### Profile
+The name assigned to a group of restrictions, defined in the `kobo--locking-profiles` sheet. It is assigned to questions and groups in the `survey` sheet and to the from in the `settings` sheet.
+#### `locked`
+Keyword used to assign a restriction to a profile in the `kobo--locking-profiles` sheet.
+#### `kobo--lock_all`
+Attribute containing a Boolean value, set in the `settings` sheet and applies all locking restrictions to the form and all questions and groups.
+#### `kobo--locking-profile`
+Column name in the `survey` and `settings` sheets where the locking profile is assigned to a question or group (in `survey`) or to the form (in `settings`).
+#### `kobo--locking-profiles`
+Sheet name where restrictions are assigned to profiles.
+#### Unlocked
+A form containing no locking attributes.
