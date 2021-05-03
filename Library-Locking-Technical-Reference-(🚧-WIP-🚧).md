@@ -8,6 +8,8 @@
   - [`settings`](#settings)
 - [XLSForm Configuration](#xlsform-configuration)
   - [`kobo--locking-profiles`](#kobo--locking-profiles)
+  - [`settings`](#settings1)
+  - [`survey`](#survey)
 - [JSON Representation](#json-representation)
 - [Locking Profiles and Asset Types](#locking-profiles-and-asset-types)
   - [Importing Locked XLSForms](#importing-locked-xlsforms)
