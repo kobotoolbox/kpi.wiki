@@ -58,6 +58,8 @@ Additionally, there is a Boolean that can set in the `settings` sheet that will 
 |----------------|
 | true           |
 
+The accepted strings for the value of `kobo--lock_all` are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). No error will be thrown if an invalid string is used, only the form will not function as intended from the user's perspective.
+
 ## XLSForm
 
 There are three sheets where locking profiles are defined and set: `survey`, `settings` and `kobo--locking-profiles`. The sheet of `kobo--locking-profiles` is not officially supported by pyxform and is KoBoToolbox-specific.
