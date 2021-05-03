@@ -81,11 +81,11 @@ Additionally, there is a Boolean that can set in the `settings` sheet that will 
 |----------------|
 | true           |
 
-The accepted strings for the value of `[kobo--lock_all](#kobo--lock_all)` are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). No error will be thrown if an invalid string is used, only the form will not function as intended from the user's perspective.
+The accepted strings for the value of [`kobo--lock_all`](#kobo--lock_all) are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). No error will be thrown if an invalid string is used, only the form will not function as intended from the user's perspective.
 
 ## XLSForm Configuration
 
-There are three sheets where locking profiles are defined and set: `survey`, `settings` and `[kobo--locking-profiles](#kobo--locking-profiles)`. The sheet of `kobo--locking-profiles` is not officially supported by [pyxform](https://github.com/XLSForm/pyxform) and is KoBoToolbox-specific, handled in [FormPack](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R18-R79).
+There are three sheets where locking profiles are defined and set: `survey`, `settings` and [`kobo--locking-profiles`](#kobo--locking-profiles). The sheet of `kobo--locking-profiles` is not officially supported by [pyxform](https://github.com/XLSForm/pyxform) and is KoBoToolbox-specific, handled in [FormPack](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R18-R79).
 
 From within the `kobo--locking-profiles` sheet, all the locking profiles are defined in matrix structure, using the keyword "[locked](#locked)" to set a specific locking "[restriction](#restriction)" to locked for a specific "[profile](#profile)". For example:
 
@@ -140,7 +140,7 @@ In the summary, the following two Boolean attributes describe an overview of the
 - `lock_all`, and
 - `lock_any`
 
-If `[kobo--locking-profile](#kobo--locking-profile)` is a column name in the `survey` sheet, it will also be listed in the `asset.summary.columns` array.
+If [`kobo--locking-profile`](#kobo--locking-profile) is a column name in the `survey` sheet, it will also be listed in the `asset.summary.columns` array.
 
 The [logic](https://github.com/kobotoolbox/kpi/pull/3082/files#diff-527a6215d93dbd35938e13897c85c1f17cd50c19f3d9379925551de4671da71bR61-R76) by which each of those Booleans are set is as follows:
 - `lock_all` is `True` _only_ if `kobo--lock_all` is set to `True` in the `settings` sheet, otherwise it is `False`
