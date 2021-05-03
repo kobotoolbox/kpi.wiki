@@ -5,9 +5,9 @@ Currently, only locking set within the XLSForm itself is supported, but will be 
 ## Restrictions
 
 There are three levels of restrictions that can be set:
-1. Question, 
-2. Group, and 
-3. Form
+1. [Question](#question-level-restrictions), 
+2. [Group](#group-level-restrictions), and 
+3. [Form](#form-level-restrictions)
 
 > Note that the restriction name, such as `choice_add` below, [is predefined](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-1aa08b99a58a277e2c4ddfb29a24c11134e0812bc89bb5606e2fd601dce6ff6aR116-R147) and only the restrictions listed below are valid options.
 
