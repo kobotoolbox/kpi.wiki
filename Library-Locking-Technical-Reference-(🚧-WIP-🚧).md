@@ -2,11 +2,18 @@
 
 Currently, only locking set within the XLSForm itself is supported, but will be incorporated into the form-builder at some point in the future.
 
-Staging server: http://kf.unicef.kbtdev.org/
+## Links
+
+- Staging server: http://kf.unicef.kbtdev.org/
+- Backend:
+  - kobotoolbox/kpi#3082
+  - kobotoolbox/formpack#238
+- Frontend:
+  - kobotoolbox/kpi#3127
 
 ## Restrictions
 
-There are three levels of restrictions that can be set:
+There are three levels of restrictions that can be set (based on [working template](https://docs.google.com/spreadsheets/d/1JI2JQ2UFrPvUh3ZuwiAoMBrol_KshkIARloSTi6UOM4/edit?usp=sharing)):
 1. [Question](#question-level-restrictions), 
 2. [Group](#group-level-restrictions), and 
 3. [Form](#form-level-restrictions)
@@ -116,7 +123,7 @@ In some spreadsheet editors, two single dashes (--) are automatically converted 
 
 There are two attributes of the asset where locking information can be accessed and modified: `asset.summary` and `asset.content`. 
 
-In the summary, the following two Boolean attributes describe an overview of the form's locking structure:
+In the summary, the following two Boolean attributes describe an overview of the form's locking structure (and locking appearance in the list view in the UI):
 - `lock_all`, and
 - `lock_any`
 
@@ -163,7 +170,7 @@ In `content.settings`, the following will be present in a JSON object:
   "kobo--lock_all": false
 }
 ```
-And finally in `content.survey`, each question that has been assigned a locking profile will have an attribute as follows:
+And finally in `content.survey`, each question that has been assigned a locking profile will have a `kobo--locking-profile` attribute as follows:
 ```json
 [
   {
@@ -211,10 +218,9 @@ Assume an XLSForm containing valid locking features is imported:
 | `question`          | import to `template`    | not locked               |
 | `question`          | `question` to `block`   | not locked               |
 
-
 ### Uploading Locked XLSForms
 
-Until uploading of XLSForms directly to `template`s [is handled](https://chat.kobotoolbox.org/#narrow/stream/7-UX.2FUI/topic/Template.20handling.20%28for.20Library.20Locking%29/near/24726), there are three main ways of obtaining a locked template:
+Until uploading of XLSForms directly to `template`s [is implemented](https://chat.kobotoolbox.org/#narrow/stream/7-UX.2FUI/topic/Template.20handling.20%28for.20Library.20Locking%29/near/24726), there are three main ways of obtaining a locked template:
 - Import a locked XLSForm as a `survey` and clone to a `template`
 - Import directly to a template with [temporary hack](https://github.com/kobotoolbox/kpi/commit/6634a308e31ef4d8619823ee1d2d7d39e71f67a3):
   - Include a `calculate` question named `kobo--template-test` in the `survey` sheet
