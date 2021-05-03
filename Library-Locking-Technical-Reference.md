@@ -253,5 +253,5 @@ Until uploading of XLSForms directly to `template`s [is implemented](https://cha
 
 ## Terminology
 
-### locked
+#### locked
 Keyword used to assign a restriction to a profile in the `kobo--locking-profiles` sheet
