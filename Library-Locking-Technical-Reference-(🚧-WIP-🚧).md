@@ -1,20 +1,17 @@
+## TOC
+
+- [Overview](#overview)
+- [Restrictions](#restrictions)
+- [XLSForm Configuration](#xlsform-configuration)
+- [JSON Representation](#json-representation)
+- [Locking Profiles and Asset Types](#locking-profiles-and-asset-types)
+- [Useful Links](#useful-links)
+
 ## Overview
 
 > Currently, only locking set within the XLSForm itself is supported, but will be incorporated into the form-builder at some point in the future.
 
 "Library locking" refers to the feature enabling various aspects of a survey to be "locked" when created from a template containing locking attributes. All aspects of a forms editing are available to be locked through the assigning of "locking profiles" to the form, question or group level. These locking profiles can be allocated granular "restrictions" that group together locking functionality or the form can be fully locked down, preventing editing of any aspect.
-
-## Useful Links
-
-- [Staging server](http://kf.unicef.kbtdev.org/)
-- [Original project outline](https://github.com/kobotoolbox/kpi/issues/2991)
-- Backend:
-  - [kobotoolbox/kpi#3082](https://github.com/kobotoolbox/kpi/pull/3082)
-  - [kobotoolbox/formpack#238](https://github.com/kobotoolbox/formpack/pull/238)
-- Frontend:
-  - [kobotoolbox/kpi#3127](https://github.com/kobotoolbox/kpi/pull/3127)
-- [Project board](https://github.com/kobotoolbox/kpi/projects/4)
-- [Internal discussion](https://chat.kobotoolbox.org/#narrow/stream/4-KoBo-Dev/topic/Library.20locking)
 
 ## Restrictions
 
@@ -231,8 +228,14 @@ Until uploading of XLSForms directly to `template`s [is implemented](https://cha
   - Include a `calculate` question named `kobo--template-test` in the `survey` sheet
 - Manually `PATCH` an "unlocked" template
 
-## UI/UX Behaviour With Locking
+## Useful Links
 
-### Fully locked form
-
-
+- [Staging server](http://kf.unicef.kbtdev.org/)
+- [Original project outline](https://github.com/kobotoolbox/kpi/issues/2991)
+- Backend:
+  - [kobotoolbox/kpi#3082](https://github.com/kobotoolbox/kpi/pull/3082)
+  - [kobotoolbox/formpack#238](https://github.com/kobotoolbox/formpack/pull/238)
+- Frontend:
+  - [kobotoolbox/kpi#3127](https://github.com/kobotoolbox/kpi/pull/3127)
+- [Project board](https://github.com/kobotoolbox/kpi/projects/4)
+- [Internal discussion](https://chat.kobotoolbox.org/#narrow/stream/4-KoBo-Dev/topic/Library.20locking)
