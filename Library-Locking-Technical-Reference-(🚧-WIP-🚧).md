@@ -170,6 +170,37 @@ And finally in `content.survey`, each question that has been assigned a locking 
 
 ## Locking Profiles and Asset Types
 
-Some stuff about how the different asset types handle locking.
+Of the four asset types (`asset`, `template`, question` and `block`), only `template`s and `survey`s handle library locking features and the locks are enforced _only_ on surveys. Practically, this means the following:
+
+Assume an XLSForm containing valid locking features is imported:
+- If imported as a `block` (imported through the Library section), then all traces of locking are excluded and/or stripped from the asset. This results in a `block` asset that will be equivalent to a form uploaded without any locking features included
+- If imported as a `survey` (imported through the Projects section) or `template` (not yet supported) then all locks are intact.
+  - If, from within the form-builder: 
+    - a question is added to the library, then all locks are stripped from the new `question` asset
+    - a group of questions is added to the library as a `block` (not yet support), then all locks are stripped
+  - If a `template` is created _from_ the locked `survey` asset, then that `template` will inherit all the locks the `survey` had,
+  - If a `survey` is created _from_ a locked `template`, the survey will inherit all the locks that the `template` had
+
+| Original Asset Type | Process                 | Resulting Asset's Status |
+|---------------------|-------------------------|--------------------------|
+| `survey`            | -                       | locked                   |
+| `survey`            | `survey` to `template`  | locked                   |
+| `survey`            | `survey` to `question   | not locked               |
+| `survey`            | `survey` to `block`     | not locked               |
+| `template`          | -                       | locked                   |
+| `template`          | `template` to `survey`  | locked                   |
+| `template`          | `template` to `question | not locked               |
+| `template`          | `template` to `block`   | not locked               |
+| `block`             | -                       | not locked               |
+| `block`             | import to `survey`      | not locked               |
+| `block`             | import to `template`    | not locked               |
+| `block`             | `block` to `question`   | not locked               |
+| `question`          | -                       | not locked               |
+| `question`          | import to `survey`      | not locked               |
+| `question`          | import to `template`    | not locked               |
+| `question`          | `question` to `block`   | not locked               |
+
+
+### Uploading Locked XLSForms
 
 ## UI/UX Behaviour With Locking
