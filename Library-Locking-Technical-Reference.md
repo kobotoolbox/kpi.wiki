@@ -89,7 +89,7 @@ There are three sheets where locking profiles are defined and set: `survey`, `se
 
 Form-level restrictions are defined in the `settings` sheet and question and group-level restrictions are defined in the `survey` sheet.
 
-From within the `kobo--locking-profiles` sheet, all the locking profiles are defined in a matrix structure, using the keyword "[locked](#locked)" to assign a "[restriction](#restriction)" to a specific "[profile](#profile)". For example:
+From within the `kobo--locking-profiles` sheet, all the locking profiles are defined in a matrix structure, [using the keyword](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R75-R77) "[locked](#locked)" to assign a "[restriction](#restriction)" to a specific "[profile](#profile)". For example:
 
 ### `kobo--locking-profiles`
 
