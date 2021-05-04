@@ -81,7 +81,7 @@ Additionally, there is a Boolean that can set in the `settings` sheet that will 
 |----------------|
 | true           |
 
-The accepted strings for the value of [`kobo--lock_all`](#kobo--lock_all) are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). No error will be thrown if an invalid string is used, only the form will not function as intended from the user's perspective.
+The accepted strings for the value of [`kobo--lock_all`](#kobo--lock_all) are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). [No error will be thrown](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-6573a09c489c0f4e13378058c131b10529a9ea0f401ffee216944eab369a95adL264-L268) if an invalid string is used, only the form will not function as intended from the user's perspective.
 
 ## XLSForm Configuration
 
