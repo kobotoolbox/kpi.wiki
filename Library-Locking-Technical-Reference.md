@@ -148,7 +148,7 @@ If [`kobo--locking-profile`](#kobo--locking-profile) is a column name in the `su
 
 The [logic](https://github.com/kobotoolbox/kpi/pull/3082/files#diff-527a6215d93dbd35938e13897c85c1f17cd50c19f3d9379925551de4671da71bR61-R76) by which each of those Booleans are set is as follows:
 - `lock_all` is `True` _only_ if `kobo--lock_all` is set to `True` in the `settings` sheet, otherwise it's `False`
-- `lock_any` is set to `True` if any of the following cases are `True`:
+- `lock_any` is set to `True` if _any_ of the following cases are `True`:
   - `lock_all` is `True`,
   - A `kobo--locking-profile` is set in the `settings` sheet, or
   - _At least one_ `kobo--locking-profile` is set in the `survey` sheet
