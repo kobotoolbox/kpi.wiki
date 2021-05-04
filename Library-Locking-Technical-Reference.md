@@ -124,7 +124,7 @@ From within the `kobo--locking-profiles` sheet, all the locking profiles are def
 
 ### Form Validation
 
-The following cases will currently throw a `FormPackLibraryLockingError`:
+The following cases will currently throw a [`FormPackLibraryLockingError`](#formpacklibrarylockingerror):
 - If a locking profile name (column header in the `kobo--locking-profiles` sheet) is "locked" (the same as the locking keyword): This is not a necessary requirement from the backend, but more just to prevent confusion in the UX of the XLSForm ([ref](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R172-R175))
 - If a restriction is listed in the `kobo--locking-profiles` `restriction` column that is invalid (not in the list of predefined restrictions) ([ref](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R71-R74))
 - If there is a sheet called `kobo--locking-profiles` but no `restriction` column ([ref](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R158-R161))
@@ -257,6 +257,8 @@ Until uploading of XLSForms directly to `template`s [is implemented](https://cha
 
 ## Terminology
 
+#### `FormPackLibraryLockingError`
+The exception class [defined in FormPack](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-8d95cd08d33d1507c0f4f5836d1936da466e7fc5ddf6bcf127daaac7761505faR8-R9) that will be thrown in the event of a library-locking-specific error.
 #### `kobo--lock_all`
 Attribute containing a Boolean value, set in the `settings` sheet and applies all locking restrictions to the form and all questions and groups.
 #### `kobo--locking-profile`
