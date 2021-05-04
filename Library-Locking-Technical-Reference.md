@@ -205,10 +205,10 @@ And finally in `content.survey`, each question that has been assigned a locking 
 
 ## Locking Profiles and Asset Types
 
-Of the four asset types (`asset`, `template`, `question` and `block`), only `template`s and `survey`s handle library locking features and the locks are enforced _only_ on surveys. Practically, this means the following:
+Of the four asset types (`asset`, `template`, `question` and `block`), [only `template`s and `survey`s handle library locking features](https://github.com/kobotoolbox/kpi/pull/3082/files#diff-9a5e3fb1b4a1e497cbcdfd20383757cf0542b43ad7fd6af29b67583e43ddd566R356-R359) and the locks are enforced _only_ on surveys. Practically, this means the following:
 
 Assume an XLSForm containing valid locking features is imported:
-- If imported as a `block` (imported through the Library section), then all traces of locking are excluded and/or stripped from the asset. This results in a `block` asset that will be equivalent to a form uploaded without any locking features;
+- If imported as a `block` (imported through the Library section), then all traces of locking are excluded and/or [stripped](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R142-R151) from [the asset](https://github.com/kobotoolbox/kpi/pull/3082/files#diff-8f034d28f38b81acc59871ef611be97065c6d4f41423bb1bac265d7bbbe52175R711-R714). This results in a `block` asset that will be equivalent to a form uploaded without any locking features;
 - If imported as a `survey` (imported through the Projects section) or `template` (not yet supported) then all locks are intact:
   - If, from within the form-builder: 
     - a question is added to the library, then all locks are stripped from the new `question` asset
