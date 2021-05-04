@@ -26,7 +26,7 @@
 
 ## Restrictions
 
-There are three levels of restrictions that can be set (based on [working template](https://docs.google.com/spreadsheets/d/1JI2JQ2UFrPvUh3ZuwiAoMBrol_KshkIARloSTi6UOM4/edit?usp=sharing)):
+There are three levels of restrictions that can be set (based on the [working template](https://docs.google.com/spreadsheets/d/1JI2JQ2UFrPvUh3ZuwiAoMBrol_KshkIARloSTi6UOM4/edit?usp=sharing)):
 1. [Question](#question-level-restrictions), 
 2. [Group](#group-level-restrictions), and 
 3. [Form](#form-level-restrictions)
