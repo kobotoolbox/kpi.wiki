@@ -167,7 +167,7 @@ In the example above, the following will be present in the `asset.summary`:
 }
 ```
 
-In the content, an attribute of `content.restrictions` exists as an array of JSON objects with the following structure:
+In the content, an attribute of [`content.kobo--locking-profiles` exists as an array of JSON objects](https://github.com/kobotoolbox/kpi/pull/3082/files#diff-9a5e3fb1b4a1e497cbcdfd20383757cf0542b43ad7fd6af29b67583e43ddd566R760) with the following structure:
 ```json
 [
   {
