@@ -140,11 +140,11 @@ In some spreadsheet editors, two single dashes (--) are automatically converted 
 
 There are two attributes of the asset where locking information can be accessed and modified: `asset.summary` and `asset.content`. 
 
+If [`kobo--locking-profile`](#kobo--locking-profile) is a column name in the `survey` sheet, it will also be listed in the `asset.summary.columns` array.
+
 In the summary, the following two Boolean attributes describe an overview of the form's locking structure (and locking appearance in the list view in the UI):
 - `lock_all`, and
 - `lock_any`
-
-If [`kobo--locking-profile`](#kobo--locking-profile) is a column name in the `survey` sheet, it will also be listed in the `asset.summary.columns` array.
 
 The [logic](https://github.com/kobotoolbox/kpi/pull/3082/files#diff-527a6215d93dbd35938e13897c85c1f17cd50c19f3d9379925551de4671da71bR61-R76) by which each of those Booleans are set is as follows:
 - `lock_all` is `True` _only_ if `kobo--lock_all` is set to `True` in the `settings` sheet, otherwise it's `False`
