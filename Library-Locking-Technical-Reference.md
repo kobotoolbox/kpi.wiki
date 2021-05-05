@@ -95,7 +95,7 @@ From within the `kobo--locking-profiles` sheet, all the locking profiles are def
 
 ### `kobo--locking-profiles`
 
-> Define the profiles and assign them restrictions. Note that not all valid restrictions need to be included in the `restriction` column, but a [`FromPackLibraryLockingError`](#formpacklibrarylockingerror) will be thrown if an invalid restriction is included.
+> Define the profiles and assign them restrictions. Note that not all valid restrictions need to be included in the `restriction` column, but a [`FormPackLibraryLockingError`](#formpacklibrarylockingerror) will be thrown if an invalid restriction is included.
 
 | restriction       | profile_1 | profile_2 | profile_3 |
 |-------------------|-----------|-----------|-----------|
