@@ -50,4 +50,6 @@ nginx_1 | nginx: [emerg] still could not bind()
 
 Checking out Enketo logs: `./run.py -cf logs --tail=10 -f enketo_express`
 
-Checking out logs: `./run.py --logs`
+Checking out main logs: `./run.py --logs`
+
+Checking out kobocat uwsgi logs: `kobo-docker/log/kobocat$ tail -f uwsgi.log`
