@@ -31,9 +31,11 @@ There are three levels of restrictions that can be set (based on the [working te
 2. [Group](#group-level-restrictions), and 
 3. [Form](#form-level-restrictions)
 
-Additionally, there is a Boolean that can set in the `settings` sheet that will render the survey completely locked. If [`kobo--lock_all`](#kobo--lock_all-1) is set to `True`, then all additional granular restrictions are redundant as the form is fully locked down. If it is set to `False` or omitted from the `settings` sheet, then defined locking profiles must be used to control the locked behaviour: 
+Additionally, there is a [`kobo--lock_all`](#kobo--lock_all-1) Boolean that can set in the `settings` sheet that will render the survey completely locked.
 
 ### `kobo--lock_all`
+
+If `kobo--lock_all` is set to `True`, then all additional granular restrictions are redundant as the form is fully locked down. If it is set to `False` or omitted from the `settings` sheet, then defined locking profiles must be used to control the locked behaviour:
 
 | kobo--lock_all |
 |----------------|
