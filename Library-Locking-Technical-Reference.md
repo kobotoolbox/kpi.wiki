@@ -8,7 +8,7 @@
   - [Form](#form-level-restrictions)
 - [XLSForm Configuration](#xlsform-configuration)
   - [`kobo--locking-profiles`](#kobo--locking-profiles)
-  - [`settings`](#settings-1)
+  - [`settings`](#settings)
   - [`survey`](#survey)
   - [Form Validation](#form-validation)
   - [Caveats](#caveats)
