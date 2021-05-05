@@ -35,7 +35,7 @@ Additionally, there is a [`kobo--lock_all`](#kobo--lock_all-1) Boolean that can 
 
 ### `kobo--lock_all`
 
-If `kobo--lock_all` is set to `True`, then all additional granular restrictions are redundant as the form is fully locked down. If it is set to `False` or omitted from the `settings` sheet, then defined locking profiles must be used to control the locked behaviour:
+If `kobo--lock_all` is set to `True`, then all additional granular restrictions are redundant as the form is _fully_ locked down. If it is set to `False` _or_ omitted from the `settings` sheet, then defined locking profiles can be used to control the locked behaviour:
 
 | kobo--lock_all |
 |----------------|
