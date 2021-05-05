@@ -2,10 +2,10 @@
 
 - [Overview](#overview)
 - [Restrictions](#restrictions)
+  - [`settings`](#settings)
   - [Question](#question-level-restrictions)
   - [Group](#group-level-restrictions)
   - [Form](#form-level-restrictions)
-  - [`settings`](#settings)
 - [XLSForm Configuration](#xlsform-configuration)
   - [`kobo--locking-profiles`](#kobo--locking-profiles)
   - [`settings`](#settings-1)
