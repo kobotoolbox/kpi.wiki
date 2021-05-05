@@ -45,3 +45,9 @@ nginx_1 | nginx: [emerg] still could not bind()
 3. Gather new static files: `python manage.py collectstatic`
 4. Exit container
 5. Restart KPI: `./run.py -cf restart kpi`
+
+## Debugging
+
+Checking out Enketo logs: `./run.py -cf logs --tail=10 -f enketo_express`
+
+Checking out logs: `./run.py --logs`
