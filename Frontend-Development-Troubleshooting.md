@@ -52,4 +52,4 @@ Checking out Enketo logs: `./run.py -cf logs --tail=10 -f enketo_express`
 
 Checking out main logs: `./run.py --logs`
 
-Checking out kobocat uwsgi logs: `kobo-docker/log/kobocat$ tail -f uwsgi.log`
+Checking out kobocat uwsgi logs: `tail -f uwsgi.log` at `kobo-docker/log/kobocat`
