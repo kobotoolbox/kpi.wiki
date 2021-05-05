@@ -48,8 +48,10 @@ nginx_1 | nginx: [emerg] still could not bind()
 
 ## Debugging
 
-Checking out Enketo logs: `./run.py -cf logs --tail=10 -f enketo_express`
-
-Checking out main logs: `./run.py --logs`
+Checking out Enketo logs: `./run.py -cf logs --tail=10 -f enketo_express` at `kobo-install`
 
 Checking out kobocat uwsgi logs: `tail -f uwsgi.log` at `kobo-docker/log/kobocat`
+
+Checking out main logs: `./run.py --logs` at `kobo-install`
+
+Check out kobocat logs `./run.py -cf logs -f --tail=10 kobocat` at `kobo-install`
