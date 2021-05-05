@@ -31,7 +31,7 @@ There are three levels of restrictions that can be set (based on the [working te
 2. [Group](#group-level-restrictions), and 
 3. [Form](#form-level-restrictions)
 
-Additionally, there is a Boolean that can set in the `settings` sheet that will render the survey completely locked. If `kobo--lock_all` is set to `True`, then all additional granular restrictions are redundant as the form is fully locked down. If it is set to `False` or omitted from the `settings` sheet, then defined locking profiles must be used to control the locked behaviour: 
+Additionally, there is a Boolean that can set in the `settings` sheet that will render the survey completely locked. If [`kobo--lock_all`](#kobo--lock_all) is set to `True`, then all additional granular restrictions are redundant as the form is fully locked down. If it is set to `False` or omitted from the `settings` sheet, then defined locking profiles must be used to control the locked behaviour: 
 
 ### `settings`
 
@@ -39,7 +39,7 @@ Additionally, there is a Boolean that can set in the `settings` sheet that will 
 |----------------|
 | true           |
 
-The accepted strings for the value of [`kobo--lock_all`](#kobo--lock_all) are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). [No error will be thrown](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-6573a09c489c0f4e13378058c131b10529a9ea0f401ffee216944eab369a95adL264-L268) if an invalid string is used, only the form will not function as intended from the user's perspective.
+The accepted strings for the value of `kobo--lock_all` are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). [No error will be thrown](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-6573a09c489c0f4e13378058c131b10529a9ea0f401ffee216944eab369a95adL264-L268) if an invalid string is used, only the form will not function as intended from the user's perspective.
 
 > Note that the restriction name, such as `choice_add` below, [is predefined](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-1aa08b99a58a277e2c4ddfb29a24c11134e0812bc89bb5606e2fd601dce6ff6aR116-R147) and only the restrictions listed below are valid options.
 
