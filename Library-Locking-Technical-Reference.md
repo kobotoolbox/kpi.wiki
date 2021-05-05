@@ -2,7 +2,7 @@
 
 - [Overview](#overview)
 - [Restrictions](#restrictions)
-  - [`settings`](#settings)
+  - [`kobo--lock_all`](#kobo--lock_all)
   - [Question](#question-level-restrictions)
   - [Group](#group-level-restrictions)
   - [Form](#form-level-restrictions)
@@ -31,9 +31,9 @@ There are three levels of restrictions that can be set (based on the [working te
 2. [Group](#group-level-restrictions), and 
 3. [Form](#form-level-restrictions)
 
-Additionally, there is a Boolean that can set in the `settings` sheet that will render the survey completely locked. If [`kobo--lock_all`](#kobo--lock_all) is set to `True`, then all additional granular restrictions are redundant as the form is fully locked down. If it is set to `False` or omitted from the `settings` sheet, then defined locking profiles must be used to control the locked behaviour: 
+Additionally, there is a Boolean that can set in the `settings` sheet that will render the survey completely locked. If [`kobo--lock_all`](#kobo--lock_all-1) is set to `True`, then all additional granular restrictions are redundant as the form is fully locked down. If it is set to `False` or omitted from the `settings` sheet, then defined locking profiles must be used to control the locked behaviour: 
 
-### `settings`
+### `kobo--lock_all`
 
 | kobo--lock_all |
 |----------------|
@@ -105,7 +105,7 @@ From within the `kobo--locking-profiles` sheet, all the locking profiles are def
 
 ### `settings`
 
-> Set form-level restrictions and [`kobo--lock_all`](#kobo--lock_all) Boolean
+> Set form-level restrictions and [`kobo--lock_all`](#kobo--lock_all-1) Boolean
 
 | kobo--locking-profile | kobo--lock_all |
 |-----------------------|----------------|
