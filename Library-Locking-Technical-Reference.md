@@ -31,6 +31,16 @@ There are three levels of restrictions that can be set (based on the [working te
 2. [Group](#group-level-restrictions), and 
 3. [Form](#form-level-restrictions)
 
+Additionally, there is a Boolean that can set in the `settings` sheet that will render the survey completely locked. If `kobo--lock_all` is set to `True`, then all additional granular restrictions are redundant as the form is fully locked down. If it is set to `False` or omitted from the `settings` sheet, then defined locking profiles must be used to control the locked behaviour: 
+
+### `settings`
+
+| kobo--lock_all |
+|----------------|
+| true           |
+
+The accepted strings for the value of [`kobo--lock_all`](#kobo--lock_all) are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). [No error will be thrown](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-6573a09c489c0f4e13378058c131b10529a9ea0f401ffee216944eab369a95adL264-L268) if an invalid string is used, only the form will not function as intended from the user's perspective.
+
 > Note that the restriction name, such as `choice_add` below, [is predefined](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-1aa08b99a58a277e2c4ddfb29a24c11134e0812bc89bb5606e2fd601dce6ff6aR116-R147) and only the restrictions listed below are valid options.
 
 ### Question-level Restrictions
@@ -73,16 +83,6 @@ There are three levels of restrictions that can be set (based on the [working te
 | translations_add    | Add new language in Translations Modal                                                 |
 | form_meta_edit      | Edit meta questions from "Layout & Settings"                                           |
 
-Additionally, there is a Boolean that can set in the `settings` sheet that will render the survey completely locked: 
-
-### `settings`
-
-| kobo--lock_all |
-|----------------|
-| true           |
-
-The accepted strings for the value of [`kobo--lock_all`](#kobo--lock_all) are the same as in the `survey` sheet that [pyxform supports](https://github.com/XLSForm/pyxform/blob/43ea039250f44cff23b3ad10740fca54dfa12383/pyxform/aliases.py#L127-L142). [No error will be thrown](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-6573a09c489c0f4e13378058c131b10529a9ea0f401ffee216944eab369a95adL264-L268) if an invalid string is used, only the form will not function as intended from the user's perspective.
-
 ## XLSForm Configuration
 
 There are three sheets where locking profiles are defined and set: `survey`, `settings` and [`kobo--locking-profiles`](#kobo--locking-profiles). The sheet of `kobo--locking-profiles` is not officially supported by [pyxform](https://github.com/XLSForm/pyxform) and is KoBoToolbox-specific, [handled in FormPack](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-f57f6fb770f92cab2c8dee56f56aa6ae4a3da963caec75e02cc50ea26d67ab11R18-R79).
@@ -109,7 +109,7 @@ From within the `kobo--locking-profiles` sheet, all the locking profiles are def
 
 | kobo--locking-profile | kobo--lock_all |
 |-----------------------|----------------|
-| profile_3             | true           |
+| profile_3             | false          |
 
 > Note that omitting `kobo--lock_all` from the settings sheet is the equivalent of setting it to `False`.
 
@@ -161,7 +161,7 @@ In the example above, the following will be present in the `asset.summary`:
     ...,
     "kobo--locking-profile"
   ],
-  "lock_all": true,
+  "lock_all": false,
   "lock_any": true,
   ...
 }
@@ -184,7 +184,7 @@ In `content.settings`, the following will be present in a JSON object:
 ```json
 {
   "kobo--locking-profile": "profile_3",
-  "kobo--lock_all": true
+  "kobo--lock_all": false
 }
 ```
 And finally in `content.survey`, each question that has been assigned a locking profile will have a `kobo--locking-profile` attribute as follows:
@@ -260,7 +260,7 @@ Until uploading of XLSForms directly to `template`s [is implemented](https://cha
 #### `FormPackLibraryLockingError`
 The exception class [defined in FormPack](https://github.com/kobotoolbox/formpack/pull/238/files?file-filters%5B%5D=.py#diff-8d95cd08d33d1507c0f4f5836d1936da466e7fc5ddf6bcf127daaac7761505faR8-R9) that will be thrown in the event of a library-locking-specific error.
 #### `kobo--lock_all`
-Attribute containing a Boolean value, set in the `settings` sheet and applies all locking restrictions to the form and all questions and groups.
+Attribute containing a Boolean value, set in the `settings` sheet and applies all locking restrictions to the form and all questions and groups (rendering granular locking profiles redundant).
 #### `kobo--locking-profile`
 Column name in the `survey` and `settings` sheets where the locking profile is assigned to a question or group (in `survey`) or to the form (in `settings`).
 #### `kobo--locking-profiles`
