@@ -20,4 +20,5 @@
 |--------------|------------------------|
 | kpi          | `2605-pyxform-upgrade` |
 | kobocat      | `604-pyxform-upgrade`  |
+| frompack     | TBD                    |
 | kobo-install | `dev`                  |
