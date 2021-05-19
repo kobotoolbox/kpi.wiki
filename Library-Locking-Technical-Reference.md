@@ -82,7 +82,7 @@ The accepted strings for the value of `kobo--lock_all` are the same as in the `s
 | group_add           | Button for grouping questions                                                          |
 | question_add        | Using "Insert cascading select" option and each Add Question and Clone Question button |
 | question_order_edit | Changing any questions order                                                           |
-| language_manage     | Manage languages in Translations Modal                                                 |
+| language_edit       | Edit languages in Translations Modal                                                 |
 | form_meta_edit      | Edit meta questions from "Layout & Settings"                                           |
 
 ## XLSForm Configuration
