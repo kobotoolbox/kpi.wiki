@@ -23,6 +23,7 @@ Hardcore options:
 4. Remove all stopped docker containers and unused data: `docker system prune`.
 5. Remove `kobo-docker` and `kobo-deployments` directories, and hard restart `kobo-install`: `python run.py --stop && python run.py --setup`.
 6. Sometimes old `.pyc` files causes errors while starting `kobo-install` (e.g. `ImportError: cannot import name KpiUidField`), use `find . -name "*.pyc" -type f -delete` in your kpi/kobocat local repository to fix it
+7. Restart your machine (srsly)
 
 ## Nginx bind issue
 
