@@ -6,7 +6,7 @@ If your http://kf.kobo.local/ is broken, try these things:
 
 1. Check out `python run.py --logs` output.
 2. Check http://kf.kobo.local/service_health/ status.
-3. You should probably be on `kobo-install` on `master` on latest commit -- see if you're not behind.
+3. You should probably be on `kobo-install` on `master` on latest commit -- see [Branching Reference](https://github.com/kobotoolbox/kpi/wiki/Branching-Reference) and if you're not behind.
 4. Restart `npm run watch`, as sometimes hot reloading chokes on itself.
 5. Restart `kpi` softly: `./run.py -cf restart kpi`
 6. Restart `kobo-install` instance: `python run.py --stop && python run.py`.
