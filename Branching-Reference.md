@@ -4,7 +4,7 @@
 
 | repo         | working branch | base branch |
 |--------------|----------------|-------------|
-| kpi          | `beta`         | `master`    |
+| kpi          | `2487-form-media` | `beta` |
 | kobocat      | `beta`         | `master`    |
 | kobo-install | `dev`          | `beta`      |
 
