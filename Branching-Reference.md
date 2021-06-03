@@ -12,7 +12,7 @@
 
 | repo         | working branch                   | base branch |
 |--------------|----------------------------------|-------------|
-| kpi          | `2767-column-filtering`          | `beta`      |
+| kpi          | `2767-basic-case-management`          | `beta`      |
 | kobocat      | `kpi-2767-basic-case-management` | `beta`      |
 | kobo-install | `dev`                            | `beta`      |
 
