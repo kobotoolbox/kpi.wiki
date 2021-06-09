@@ -4,7 +4,7 @@
 
 | repo         | working branch | base branch |
 |--------------|----------------|-------------|
-| kpi          | `2487-form-media` | `beta` |
+| kpi          | `beta` | `master` |
 | kobocat      | `beta`         | `master`    |
 | kobo-install | `dev`          | `beta`      |
 
@@ -12,7 +12,7 @@
 
 | repo         | working branch                   | base branch |
 |--------------|----------------------------------|-------------|
-| kpi          | `2767-basic-case-management`          | `beta`      |
+| kpi          | `3134-use-abc-with-django-models`          | `beta`      |
 | kobocat      | `kpi-2767-basic-case-management` | `beta`      |
 | kobo-install | `dev`                            | `beta`      |
 
@@ -20,8 +20,8 @@
 
 | repo         | working branch                   | base branch |
 |--------------|----------------------------------|-------------|
-| kpi          | `2768-more-row-level-access`     | `?`         |
-| kobocat      | `kpi-3115-row-level-write-perms` | `?`         |
+| kpi          | `2768-more-row-level-access`     | `beta`         |
+| kobocat      | `kpi-3115-row-level-write-perms` | `beta`         |
 | kobo-install | `dev`                            | `beta`      |
 
 ### Pyxform upgrade to v1.5.0
