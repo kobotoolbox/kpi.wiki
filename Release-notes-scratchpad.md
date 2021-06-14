@@ -4,6 +4,10 @@ do not edit here. edit your PR descriptions directly. thank you.
 
 | PR | Description | Related Issues |
 | - | - | - |
+| [#3255](https://github.com/kobotoolbox/kpi/pull/3255) | Enable anonymous limited access in KPI interface<br>Allows anonymous (not logged in) access to a limited part of KPI interface. | Fixes [#1659](https://github.com/kobotoolbox/kpi/issues/1659)<br>Fixes [#3222](https://github.com/kobotoolbox/kpi/issues/3222)<br>Requires ~~[#3215](https://github.com/kobotoolbox/kpi/issues/3215)~~ [#3256](https://github.com/kobotoolbox/kpi/issues/3256) to be completely operational (but would work good enough without it) |
+| [#3261](https://github.com/kobotoolbox/kpi/pull/3261) | Enforce readonly state at the DB router level<br>When a DB model class has the attribute `readonly` equals to `True`, creating or changing entries will raise an exception. | Fixes [#3258](https://github.com/kobotoolbox/kpi/issues/3258) |
+| [#3259](https://github.com/kobotoolbox/kpi/pull/3259) | Make the admin user report pull data from KoBoCAT tables instead of KPI<br>The generated CSV returns the correct values instead of `!FAILED! , Cannot query "<username>": Must be "KoBocatUser instance` | Fixes 3253 |
+| [#3256](https://github.com/kobotoolbox/kpi/pull/3256) | Fix `AnonymousUser` listed permissions on public asset | closes [#3215](https://github.com/kobotoolbox/kpi/issues/3215) (on `master` branch) |
 | [#3226](https://github.com/kobotoolbox/kpi/pull/3226) | Add `sync_kobocat_form_media` management command<br>Management command, `sync_kobocat_form_media`, created to allow for form-media from kobocat to be synced with KPI's replacement model. | closes [#2675](https://github.com/kobotoolbox/kpi/issues/2675) |
 | [#3273](https://github.com/kobotoolbox/kpi/pull/3273) | Don't force form media's `dropzone` look everywhere<br>Revert global `dropzone` CSS changes, make changes specific to form media's dropzone. |  |
 | [#3272](https://github.com/kobotoolbox/kpi/pull/3272) | Change Data side tabs order<br>Change Data side tabs order - Table tab is first now and is the default tab for Data. | Fixes [#3269](https://github.com/kobotoolbox/kpi/issues/3269) |
