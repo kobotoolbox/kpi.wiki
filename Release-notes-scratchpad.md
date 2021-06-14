@@ -51,3 +51,32 @@ do not edit here. edit your PR descriptions directly. thank you.
 | [#3112](https://github.com/kobotoolbox/kpi/pull/3112) | Move surveyCompanion store to separate file<br>This is small code refactor change, nothing user oriented. I moved one of the stores to a separate file to avoid potential circular import warning. | Part of [#3032](https://github.com/kobotoolbox/kpi/issues/3032) |
 | [#2925](https://github.com/kobotoolbox/kpi/pull/2925) | Reworked basic form media UI with actions<br>Implemented `actions` to help serve the form media modal. Improves error handling and extensibility. | [#2695](https://github.com/kobotoolbox/kpi/issues/2695) |
 | [#2695](https://github.com/kobotoolbox/kpi/pull/2695) | Basic form media uploading modal<br>Very basic UI made to replace the KC iframe in `settings/media`. Still basic and needs ui design but functionality described below has been achieved:<br><br>- [x]     Upload single files<br>- [x]     Upload multiple files (I only noticed this was possible a few days ago ! )<br>- [x]     Add media URLs (pending back-end support)<br>- [x]     View current files<br>- [x]     View current URLs<br>- [x]     Delete files<br>- [x]     Remove URLs<br>- [x]     Remove owner only access to form media page ([#2647](https://github.com/kobotoolbox/kpi/issues/2647), [#2657](https://github.com/kobotoolbox/kpi/issues/2657))<br><br>URL functionality pending back-end support: https://www.flowdock.com/app/kobotoolbox/kobo/threads/78V2a4RfL2rIlTdbZuuFkplFkc2<br><br>Functionality so far:<br>![basic-form-media-ui](https://user-images.githubusercontent.com/16762675/83195196-d7778a00-a107-11ea-9eb0-f1bb015d4057.gif) | Fixes [#2673](https://github.com/kobotoolbox/kpi/issues/2673), [#2647](https://github.com/kobotoolbox/kpi/issues/2647) |
+
+# KoBoCAT
+
+| PR | Description | Related Issues |
+| - | - | - |
+| [#694](https://github.com/kobotoolbox/kobocat/pull/694) | Add a flag `from_kpi` on media files <br>Adds a new field on the `main_metadata` table to distinguish between files uploaded directly to KoBoCAT and files synchronised from KPI.<br><br>The name and hash of files can now be set explicitly in `POST` requests that create metadata objects. This helps KPI to synchronise files correctly. |  |
+| [#634](https://github.com/kobotoolbox/kobocat/pull/634) | [Python3 and Django2.2 upgrade] part 6 - Bulk update: remove object inheritance |  |
+| [#726](https://github.com/kobotoolbox/kobocat/pull/726) | Add validation metadata content type support to `beta`  |  |
+| [#722](https://github.com/kobotoolbox/kobocat/pull/722) | Readd background documents |  |
+| [#720](https://github.com/kobotoolbox/kobocat/pull/720) | Removed recaptcha client dependency and registration HTML templates |  |
+| [#711](https://github.com/kobotoolbox/kobocat/pull/711) | Added missing api endpoint |  |
+| [#703](https://github.com/kobotoolbox/kobocat/pull/703) | Created Submission Counter Model |  |
+| [#719](https://github.com/kobotoolbox/kobocat/pull/719) | Apply pyxform 1.5.1 upgrade to beta branch<br>Addresses any conflicts and Python 3 / Django 2 incompatibilities with the previous upgrade to pyxform 1.5.1 ([#716](https://github.com/kobotoolbox/kobocat/issues/716)). | Incorporates [#716](https://github.com/kobotoolbox/kobocat/issues/716)<br>Closes [#604](https://github.com/kobotoolbox/kobocat/issues/604) (on beta branch)<br>Supersedes [#699](https://github.com/kobotoolbox/kobocat/issues/699) (completely)<br>Begins work on [#718](https://github.com/kobotoolbox/kobocat/issues/718) |
+| [#713](https://github.com/kobotoolbox/kobocat/pull/713) | Python3 and Django2.2 upgrade punch list items |  |
+| [#708](https://github.com/kobotoolbox/kobocat/pull/708) | Fix argparse config for sync_mongo |  |
+| [#702](https://github.com/kobotoolbox/kobocat/pull/702) | Fix docs typo |  |
+| [#704](https://github.com/kobotoolbox/kobocat/pull/704) | Fixed apt dependencies breaking |  |
+| [#695](https://github.com/kobotoolbox/kobocat/pull/695) | GitHub actions for Python 3 |  |
+| [#693](https://github.com/kobotoolbox/kobocat/pull/693) | Skip AlterUniqueTogether for logger_xform |  |
+| [#692](https://github.com/kobotoolbox/kobocat/pull/692) | Remove old SMS model functions and run migrations |  |
+| [#683](https://github.com/kobotoolbox/kobocat/pull/683) | [Python3 and Django2.2 upgrade] part 6 - Settings files refactoring |  |
+| [#681](https://github.com/kobotoolbox/kobocat/pull/681) | [Python3 and Django2.2 upgrade] part 5 - Updated docker image with non-root user  |  |
+| [#682](https://github.com/kobotoolbox/kobocat/pull/682) | [Python3 and Django2.2 upgrade] part 4 - Upgrade to Django 2.2 |  |
+| [#680](https://github.com/kobotoolbox/kobocat/pull/680) | [Python3 and Django2.2 upgrade] part 3 - Bulk update: remove object inheritance |  |
+| [#679](https://github.com/kobotoolbox/kobocat/pull/679) | [Python3 and Django2.2 upgrade] part 2 - Bulk update: Drop `__future__` imports |  |
+| [#678](https://github.com/kobotoolbox/kobocat/pull/678) | [Python3 and Django2.2 upgrade] part 1 - Use Python 3 & Django 1.11 |  |
+| [#677](https://github.com/kobotoolbox/kobocat/pull/677) | [Python3 and Django2.2 upgrade] part 0 - Remove legacy views |  |
+| [#634](https://github.com/kobotoolbox/kobocat/pull/634) | [Python3 and Django2.2 upgrade] part 6 - Bulk update: remove object inheritance |  |
+| [#646](https://github.com/kobotoolbox/kobocat/pull/646) | Removed old check for ziggy |  |
