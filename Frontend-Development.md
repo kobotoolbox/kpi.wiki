@@ -1,0 +1,47 @@
+## Code style
+
+We use multiple different libraries that forces the code to be consistent. Please make sure your code editor has all possible plugins installed!
+
+- we use spaces 🙊 
+- [JSDoc](https://jsdoc.app/) currently we comment everything, but will be dropping it when we move to TypeScript
+- [editorconfig](https://editorconfig.org/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/.editorconfig)) - best set it to autofix on file save
+- [prettier](https://prettier.io) ([our config](https://github.com/kobotoolbox/kpi/blob/master/.prettierrc.json)) - as for now please use it only on files you've edited in a great way, or on new files
+- [eslint](https://eslint.org/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/.eslintrc.json))
+- [stylelint](https://stylelint.io/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/.stylelintrc.json))
+- [coffeelint](http://www.coffeelint.org/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/coffeelint.json))
+
+## Files architecture
+
+Some rules we follow:
+
+- only one React component per file
+- generally we prefer smaller files
+- when creating new React component:
+  - you should create all it's files next to it, e.g.:
+    ```
+    jsapp/js/components/submissions/table.es6
+    jsapp/js/components/submissions/table.tests.es6
+    jsapp/js/components/submissions/table.scss
+    ```
+  - import styles file in the component `.es6` file
+- don't use relative paths in imports
+
+## Adding new icons
+
+Some notes first:
+
+- we generate an icons font from `svg` files using [webfonts-generator](https://www.npmjs.com/package/webfonts-generator) package
+- the source of the icons is the Sketch file from our Google Drive: `/Kobo Product Design/Design Current/04. Design/Comps Sketch/Icons.sketch`
+- all the icons need to have the same artboard size (`webfonts-generator` requirement)
+- after [kpi#3305](https://github.com/kobotoolbox/kpi/issues/3305) is done, this will be much simpler 😇
+
+Steps to take when adding new icon:
+
+1. Open `Icons.sketch`
+2. Create new artboard `Icons/<icon-name>`, make sure it is exportable (easiest way is to clone an existing one)
+3. Draw the icon or drag&drop existing SVG file, make sure the paths are combined and the color is black (`#000000`)
+4. Export all icons
+5. Copy new icon from `Icons/<icon-name>.svg` to `jsapp/svg-icons` in KPI repository
+6. Run the new `svg` file through [ImageOptim.app](https://imageoptim.com) or some alternative non-destructive SVG compressor
+7. Run `npm run generate-icons`
+8. Use your new icon: `<i className='k-icon k-icon-<icon-name>'/>`
