@@ -24,6 +24,8 @@ Some rules we follow:
     jsapp/js/components/submissions/table.scss
     ```
   - import styles file in the component `.es6` file
+- group `.es6` files by feature, e.g. `library/`, `submissions/`
+- generic/common React components go to `jsapp/js/components/common` directory
 - don't use relative paths in imports
 
 ## Adding new icons
