@@ -9,6 +9,7 @@ We use multiple different libraries that forces the code to be consistent. Pleas
 - [eslint](https://eslint.org/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/.eslintrc.json))
 - [stylelint](https://stylelint.io/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/.stylelintrc.json))
 - [coffeelint](http://www.coffeelint.org/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/coffeelint.json))
+- we prefer `() => {}` over `function () {}` for unnamed callback functions for brevity
 
 ## Files architecture
 
