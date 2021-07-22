@@ -9,7 +9,17 @@ We use multiple different libraries that forces the code to be consistent. Pleas
 - [eslint](https://eslint.org/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/.eslintrc.json))
 - [stylelint](https://stylelint.io/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/.stylelintrc.json))
 - [coffeelint](http://www.coffeelint.org/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/coffeelint.json))
-- we prefer `() => {}` over `function () {}` for unnamed callback functions for brevity
+- we prefer `() => {}` over `function () {}` for unnamed callback functions (for brevity)
+
+## Workflow
+
+We follow Clenup First™ methodology. It boils down to making a cleanup-only PR before starting any work. A step-by-step guide would be:
+
+1. Think about which files your changes will touch.
+2. Make a PR that includes only cleanup changes in those files.
+3. Make a new branch for the actual changes from the cleanup branch.
+
+That way we get less merge conflicts, and less complex PRs to review.
 
 ## Files architecture
 
