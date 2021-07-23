@@ -18,6 +18,8 @@ We follow Clenup First™ methodology. It boils down to making a cleanup-only PR
 1. Think about which files your changes will touch.
 2. Make a PR that includes only cleanup^1 changes in those files.
 3. Make a new branch for the actual changes from the cleanup branch.
+4. If you end up needing to cleanup more files as you work, make a new cleanup PR.
+5. If you end up cleaning more files than needed, it's ok.
 
 That way we get less merge conflicts, and less complex PRs to review.
 
