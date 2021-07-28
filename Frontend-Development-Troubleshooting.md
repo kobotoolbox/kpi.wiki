@@ -19,8 +19,11 @@ Hardcore options:
 
 1. Restart Docker.
 2. Wipe out database by removing `kobo-docker/.vols` directory.
-3. Stop all docker containers `docker stop $(docker ps -aq)`. (Longer better version: `docker rm $(docker ps -a -q); docker rmi $(docker images -q); docker volume rm $(docker volume ls -qf dangling=true)`)
-4. Remove all stopped docker containers and unused data: `docker system prune`.
+3. Stop all docker containers `docker stop $(docker ps -aq)`.
+4. Remove all stopped docker containers and unused data: `docker system prune`. A longer better version: 
+   ```
+   docker rm $(docker ps -a -q); docker rmi $(docker images -q); docker volume rm $(docker volume ls -qf dangling=true)
+   ```
 5. Remove `kobo-docker` and `kobo-deployments` directories, and hard restart `kobo-install`: `python run.py --stop && python run.py --setup`.
 6. Sometimes old `.pyc` files causes errors while starting `kobo-install` (e.g. `ImportError: cannot import name KpiUidField`), use `find . -name "*.pyc" -type f -delete` in your kpi/kobocat local repository to fix it
 7. Restart your machine (srsly)
