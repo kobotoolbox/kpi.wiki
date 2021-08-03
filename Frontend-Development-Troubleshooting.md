@@ -69,5 +69,5 @@ Check out kobocat logs `./run.py -cf logs -f --tail=10 kobocat` at `kobo-install
 This happens because Node doesn't have enough memory. To fix that, either try upgrading Node to newer version or this in terminal:
 
 ```
-`export NODE_OPTIONS="--max-old-space-size=8192"`
+export NODE_OPTIONS="--max-old-space-size=8192"
 ```
