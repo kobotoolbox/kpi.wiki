@@ -66,7 +66,7 @@ Check out kobocat logs `./run.py -cf logs -f --tail=10 kobocat` at `kobo-install
 
 `ts-loader FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory`
 
-This happens because Node doesn't have enough memory. To fix that, either try upgrading Node to newer version or this:
+This happens because Node doesn't have enough memory. To fix that, either try upgrading Node to newer version or this in terminal:
 
 ```
 `export NODE_OPTIONS="--max-old-space-size=8192"`
