@@ -59,3 +59,15 @@ Checking out kobocat uwsgi logs: `tail -f uwsgi.log` at `kobo-docker/log/kobocat
 Checking out main logs: `./run.py --logs` at `kobo-install`
 
 Check out kobocat logs `./run.py -cf logs -f --tail=10 kobocat` at `kobo-install`
+
+## Misc problems
+
+### JS out of memory
+
+`ts-loader FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory`
+
+This happens because Node doesn't have enough memory. To fix that, either try upgrading Node to newer version or this:
+
+```
+`export NODE_OPTIONS="--max-old-space-size=8192"`
+```
