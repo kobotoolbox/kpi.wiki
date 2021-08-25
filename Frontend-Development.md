@@ -72,3 +72,22 @@ We are incrementally migrating our codebase to TypeScript. Here's a bunch of use
   2. Leave untyped file as is, but create `<file name>.d.ts` file next to it with types definitions.
 - Let's define types for all the endpoints responses in `dataInterface.d.ts` for now. Ultimately we would probably move them to their respective files with actions definitions, but this plan is not yet fully developed.
 - When writing types for a Reflux store, you need to create a class that extends `Reflux.Store`, see `assetStore.ts` as a good example file.
+- TypeScript has two different kinds of modules: ambient and normal. This is best described with example - imagine I have some `.d.ts` file with type definition - thanks to TypeScript, we can use the `Asset` interface in all the places without importing it (this is the ambient module):
+  ```typescript
+  interface Asset {
+    type: string
+  }
+  ```
+  And now we introduce an `enum AssetType` with all possible asset types in `constants.ts` file. We want to use it at `Asset` interface for `type` property. We could do this:
+  ```typescript
+  import {AssetType} from 'js/constants'
+  interface Asset {
+    type: AssetType
+  }
+  ```
+  But if a typescript definition file has any import it stops being "ambient" module and becomes a "normal" one, meaning that we no longer can use `Asset` without importing it. This is definitely not nice. But there is a nice override (a dynamic import) that allows importing some type from other file without compromising the ambient status:
+  ```typescript
+  interface Asset {
+    type: import('js/constants').AssetType
+  }
+  ```
