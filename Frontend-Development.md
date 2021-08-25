@@ -63,7 +63,7 @@ Steps to take when adding new icon:
 7. Run `npm run generate-icons`
 8. Use your new icon: `<i className='k-icon k-icon-<icon-name>'/>`
 
-## Typescriptize guide
+## TypeScript migration
 
 We are incrementally migrating our codebase to TypeScript. Here's a bunch of useful (and still very much evolving!) notes:
 
