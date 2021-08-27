@@ -56,7 +56,7 @@ The accepted strings for the value of `kobo--lock_all` are the same as in the `s
 | choice_order_edit        | Reorder the choices of a select_* question                       |
 | question_delete          | Delete a given question                                          |
 | question_label_edit      | Edit an existing label or hint                                   |
-| question_settings_edit   | Edit a question's settings (other than constraints or relevants) |
+| question_settings_edit   | Edit a question's settings (other than constraint or relevant)   |
 | question_skip_logic_edit | Edit a question's skip logic settings                            |
 | question_validation_edit | Edit a question's validation criteria settings                   |
 
@@ -82,7 +82,7 @@ The accepted strings for the value of `kobo--lock_all` are the same as in the `s
 | group_add           | Button for grouping questions                                                          |
 | question_add        | Using "Insert cascading select" option and each Add Question and Clone Question button |
 | question_order_edit | Changing any questions order                                                           |
-| language_edit       | Edit languages in Translations Modal                                                 |
+| language_edit       | Edit languages in Translations Modal                                                   |
 | form_meta_edit      | Edit meta questions from "Layout & Settings"                                           |
 
 ## XLSForm Configuration
@@ -119,10 +119,10 @@ From within the `kobo--locking-profiles` sheet, all the locking profiles are def
 
 > Set question and group-level restrictions
 
-| type       | name    | kobo--locking-profile |
-|------------|---------|-----------------------|
-| select_one | country | profile_1             |
-| select_one | city    | profile_2             |
+| type                 | name    | kobo--locking-profile |
+|----------------------|---------|-----------------------|
+| select_one countries | country | profile_1             |
+| select_one cities    | city    | profile_2             |
 
 ### Form Validation
 
