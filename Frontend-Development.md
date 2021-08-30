@@ -67,9 +67,10 @@ Steps to take when adding new icon:
 
 We are incrementally migrating our codebase to TypeScript. Here's a bunch of useful (and still very much evolving!) notes:
 
-- When you encounder an untyped file (e.g. your new `.ts`/`.tsx` file has an import that is not TypeScript) there are two approaches:
-  1. Switch the untyped file to TypeScript (i.e. change the file extension and write types for everything inside).
-  2. Leave untyped file as is, but create `<file name>.d.ts` file next to it with types definitions.
+- When you rename `es6` file, if it's a component, rename it to `tsx`, else go with `ts`.
+- When you encounter an untyped file (e.g. your new `.ts`/`.tsx` file has an import that is not TypeScript) there are two approaches:
+  1. Preferred: Switch the untyped file to TypeScript (i.e. change the file extension and write types for everything inside).
+  2. Faster: Leave untyped file as is, but create `<file name>.d.ts` file next to it with types definitions.
 - Let's define types for all the endpoints responses in `dataInterface.d.ts` for now. Ultimately we would probably move them to their respective files with actions definitions, but this plan is not yet fully developed.
 - When writing types for a Reflux store, you need to create a class that extends `Reflux.Store`, see `assetStore.ts` as a good example file.
 - TypeScript has two different kinds of modules: ambient and normal. This is best described with example - imagine I have some `.d.ts` file with type definition - thanks to TypeScript, we can use the `Asset` interface in all the places without importing it (this is the ambient module):
