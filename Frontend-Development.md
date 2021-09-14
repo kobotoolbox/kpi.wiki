@@ -11,8 +11,8 @@ We use multiple different libraries that forces the code to be consistent. Pleas
 - [coffeelint](http://www.coffeelint.org/) ([our config](https://github.com/kobotoolbox/kpi/blob/master/coffeelint.json))
 - we prefer `() => {}` over `function () {}` for unnamed callback functions (for brevity).
 - for S(CSS) we follow [BEM](http://getbem.com/introduction/) methodology (use our built in `bem`/`makeBem` utility), also:
-  - avoid nested class names
-  - avoid using `&` shortcut
+  - try avoiding nested class names
+  - try avoiding the `&` shortcut
 
 ## Workflow
 
