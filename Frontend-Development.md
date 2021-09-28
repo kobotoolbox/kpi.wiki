@@ -95,3 +95,4 @@ We are incrementally migrating our codebase to TypeScript. Here's a bunch of use
     type: import('js/constants').AssetType
   }
   ```
+- all `interface`s, `type`s and `enum`s should be named using PascalCase
